@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Power of an Accomplice | Learning Module</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c; /* A dark navy inspired by the logo background */
+            color: #E2E8F0;
+        }
+        /* Custom colors inspired by the logo */
+        .bg-brand-dark { background-color: #1a202c; }
+        .bg-brand-card { background-color: #2d3748; }
+        .text-brand-blue { color: #4299e1; } /* A vibrant blue from the handshake */
+        .text-brand-gold { color: #F6E05E; } /* A bright gold from the star */
+        .border-brand-blue { border-color: #4299e1; }
+        .border-brand-gold { border-color: #F6E05E; }
+        .accent-brand-gold { accent-color: #F6E05E; }
+
+        /* Custom styles for the spectrum */
+        .spectrum-line {
+            height: 4px;
+            background: linear-gradient(90deg, #4299e1, #F6E05E);
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .spectrum-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .spectrum-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+        }
+        .slider-value {
+            transition: opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-5xl">
+
+        <header class="text-center mb-12 md:mb-20">
+            <div class="flex justify-center items-center mb-4">
+                <svg class="w-16 h-16 mr-4" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M72.5 45C72.5 59.665 60.665 71.5 46 71.5C31.335 71.5 19.5 59.665 19.5 45C19.5 30.335 31.335 18.5 46 18.5C60.665 18.5 72.5 30.335 72.5 45Z" stroke="#4299e1" stroke-width="3"/>
+                    <path d="M66 65L80.5 79.5" stroke="#4299e1" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M46 25L49.5359 32.0635L57 33.2257L51.5 38.5729L52.9279 46L46 42.3365L39.0721 46L40.5 38.5729L35 33.2257L42.4641 32.0635L46 25Z" fill="#F6E05E"/>
+                </svg>
+                <h1 class="text-4xl md:text-5xl font-extrabold">
+                    <span class="text-brand-blue">Beyond Partnership:</span>
+                    <span class="block text-white">The Power of an Accomplice</span>
+                </h1>
+            </div>
+            <p class="text-lg text-gray-400 mt-2">An interactive guide to deeper, more impactful collaboration.</p>
+        </header>
+
+        <section id="self-assessment" class="mb-16 md:mb-24">
+            <div class="bg-brand-card rounded-xl p-6 md:p-8 shadow-lg border border-gray-700">
+                <h2 class="text-2xl md:text-3xl font-bold mb-2 text-center">
+                    Let's Start With You: <span class="text-brand-gold">What's Your Collaboration Style?</span>
+                </h2>
+                <p class="text-center text-gray-400 mb-8">⏱️ Time: 5 minutes. On a scale of 1 to 10, how often do these statements reflect your actions?</p>
+
+                <div class="space-y-8">
+                    <div class="slider-container">
+                        <label for="slider1" class="block mb-2 font-semibold text-gray-300">I roll up my sleeves. I get in the trenches to help implement solutions.</label>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-500">Rarely</span>
+                            <input type="range" id="slider1" min="1" max="10" value="5" class="w-full h-2 bg-gray-600 rounded-lg appearance-none cursor-pointer accent-brand-gold slider">
+                            <span class="text-sm text-gray-500">Consistently</span>
+                            <span class="slider-value font-bold text-brand-gold text-lg w-8 text-center">5</span>
+                        </div>
+                    </div>
+                    <div class="slider-container">
+                        <label for="slider2" class="block mb-2 font-semibold text-gray-300">I have skin in the game. My success is genuinely tied to the outcome.</label>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-500">Rarely</span>
+                            <input type="range" id="slider2" min="1" max="10" value="5" class="w-full h-2 bg-gray-600 rounded-lg appearance-none cursor-pointer accent-brand-gold slider">
+                            <span class="text-sm text-gray-500">Consistently</span>
+                            <span class="slider-value font-bold text-brand-gold text-lg w-8 text-center">5</span>
+                        </div>
+                    </div>
+                    <div class="slider-container">
+                        <label for="slider3" class="block mb-2 font-semibold text-gray-300">Their win is my win. I measure my success by their growth and transformation.</label>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-500">Rarely</span>
+                            <input type="range" id="slider3" min="1" max="10" value="5" class="w-full h-2 bg-gray-600 rounded-lg appearance-none cursor-pointer accent-brand-gold slider">
+                            <span class="text-sm text-gray-500">Consistently</span>
+                            <span class="slider-value font-bold text-brand-gold text-lg w-8 text-center">5</span>
+                        </div>
+                    </div>
+                    <div class="slider-container">
+                        <label for="slider4" class="block mb-2 font-semibold text-gray-300">I'm all in. I step outside my defined role to achieve a breakthrough.</label>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-500">Rarely</span>
+                            <input type="range" id="slider4" min="1" max="10" value="5" class="w-full h-2 bg-gray-600 rounded-lg appearance-none cursor-pointer accent-brand-gold slider">
+                            <span class="text-sm text-gray-500">Consistently</span>
+                            <span class="slider-value font-bold text-brand-gold text-lg w-8 text-center">5</span>
+                        </div>
+                    </div>
+                    <div class="slider-container">
+                        <label for="slider5" class="block mb-2 font-semibold text-gray-300">I put my name on the line. I stake my reputation on the people I work with.</label>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-500">Rarely</span>
+                            <input type="range" id="slider5" min="1" max="10" value="5" class="w-full h-2 bg-gray-600 rounded-lg appearance-none cursor-pointer accent-brand-gold slider">
+                            <span class="text-sm text-gray-500">Consistently</span>
+                            <span class="slider-value font-bold text-brand-gold text-lg w-8 text-center">5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 bg-gray-800/50 rounded-lg text-center">
+                    <p class="font-semibold text-brand-blue">💡 Find Your Growth Zone</p>
+                    <p class="text-gray-400">Note your lowest score. This is your biggest opportunity for growth in this module!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="main-content" class="mb-16 md:mb-24">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center">
+                The Spectrum of Impact: <span class="text-brand-blue">5 Levels of Working Together</span>
+            </h2>
+            <p class="text-center text-gray-400 mb-2">⏱️ Time: 20 minutes</p>
+
+            <div class="bg-black rounded-xl aspect-video w-full max-w-3xl mx-auto mb-12 flex items-center justify-center border-2 border-gray-700">
+                <div class="text-center">
+                    <svg class="w-16 h-16 text-gray-600 mx-auto" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"></path></svg>
+                    <p class="text-gray-500 mt-2">🎬 Start Here: Watch This 3-Minute Video</p>
+                </div>
+            </div>
+
+            <div class="relative mt-16 px-4">
+                <div class="spectrum-line absolute w-full left-0"></div>
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+
+                    <div class="spectrum-item bg-brand-card p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                        <div class="text-4xl mb-3">🧑‍🏫</div>
+                        <h3 class="text-xl font-bold text-white">The Advisor</h3>
+                        <p class="text-sm text-brand-blue font-semibold mt-2 mb-3">"Here's what you should do."</p>
+                        <p class="text-sm text-gray-400">Offers direction from a safe distance. The interaction is transactional and low-risk.</p>
+                    </div>
+
+                    <div class="spectrum-item bg-brand-card p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                        <div class="text-4xl mb-3">📋</div>
+                        <h3 class="text-xl font-bold text-white">The Consultant</h3>
+                        <p class="text-sm text-brand-blue font-semibold mt-2 mb-3">"Here's a detailed roadmap."</p>
+                        <p class="text-sm text-gray-400">Provides a formal plan but leaves the heavy lifting and outcome to the client.</p>
+                    </div>
+
+                    <div class="spectrum-item bg-brand-card p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                        <div class="text-4xl mb-3">🤝</div>
+                        <h3 class="text-xl font-bold text-white">The Collaborator</h3>
+                        <p class="text-sm text-brand-blue font-semibold mt-2 mb-3">"Let's build this together."</p>
+                        <p class="text-sm text-gray-400">Works alongside you on a defined project. Risk and success are shared within clear boundaries.</p>
+                    </div>
+
+                    <div class="spectrum-item bg-brand-card p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                        <div class="text-4xl mb-3">🔗</div>
+                        <h3 class="text-xl font-bold text-white">The Partner</h3>
+                        <p class="text-sm text-brand-blue font-semibold mt-2 mb-3">"We share the same goal."</p>
+                        <p class="text-sm text-gray-400">A deep, ongoing relationship where goals, finances, and reputations are formally intertwined.</p>
+                    </div>
+
+                    <div class="spectrum-item bg-brand-card p-6 rounded-xl shadow-lg border-2 border-brand-gold text-center">
+                        <div class="text-4xl mb-3">🔥</div>
+                        <h3 class="text-xl font-bold text-brand-gold">The Accomplice</h3>
+                        <p class="text-sm text-brand-gold font-semibold mt-2 mb-3">"Your fight is my fight."</p>
+                        <p class="text-sm text-gray-300">Moves beyond roles to a mutual investment in transformation. Shares personal risk.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="reflection" class="mt-16 md:mt-24">
+            <div class="bg-brand-card rounded-xl p-6 md:p-8 shadow-lg border border-gray-700">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-center text-brand-blue">
+                    ✍️ Reflection: Connect to Your Experience
+                </h2>
+                <p class="text-center text-gray-400 mb-6">⏱️ Time: 5 minutes</p>
+                <div class="space-y-4 text-gray-300">
+                    <p><strong>1. Identify a Relationship:</strong> Bring to mind your most impactful professional relationship—one where you truly felt "in it together."</p>
+                    <p><strong>2. Place It on the Spectrum:</strong> Where would you honestly place that relationship on the Spectrum of Impact? Was it true Partnership, or did it verge into Accompliceship?</p>
+                    <p><strong>3. Analyze the "How":</strong> What specific actions or mindsets (from you or them) elevated it beyond simple collaboration? How was that trust built?</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="text-center p-8 mt-12 border-t border-gray-800">
+        <p class="text-gray-500">&copy; 2024 Seeking an Accomplice Learning Module</p>
+    </footer>
+
+    <script>
+        // JavaScript to update slider value displays
+        document.addEventListener('DOMContentLoaded', () => {
+            const sliders = document.querySelectorAll('.slider-container');
+            sliders.forEach(container => {
+                const slider = container.querySelector('input[type="range"]');
+                const valueDisplay = container.querySelector('.slider-value');
+
+                slider.addEventListener('input', () => {
+                    valueDisplay.textContent = slider.value;
+                    valueDisplay.style.opacity = '1';
+                });
+                slider.addEventListener('blur', () => {
+                    valueDisplay.style.opacity = '1';
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
